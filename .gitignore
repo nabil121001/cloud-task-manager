@@ -1,0 +1,17 @@
+# Compiled Java files
+*.class
+
+# Saved tasks and logs
+data/
+*.log
+
+# Keys and credentials
+*.pem
+*.key
+*.ppk
+.env
+
+# Editor and system files
+.idea/
+.vscode/
+.DS_Store
