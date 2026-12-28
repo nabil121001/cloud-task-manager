@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud Task Manager</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Cloud Task Manager</h1>
+      <p>Running on <strong id="host"></strong></p>
+    </header>
+
+    <section class="stats" aria-label="Task statistics">
+      <div><strong id="total">0</strong><span>Total</span></div>
+      <div><strong id="pending">0</strong><span>Pending</span></div>
+      <div><strong id="completed">0</strong><span>Completed</span></div>
+      <div><strong id="percent">0%</strong><span>Progress</span></div>
+      <progress id="bar" max="100" value="0" aria-label="Completed tasks"></progress>
+    </section>
+
+    <form id="add-form">
+      <input id="title" maxlength="200" placeholder="What needs to be done?" aria-label="New task" autocomplete="off" required>
+      <button type="submit">Add task</button>
+    </form>
+    <p id="error" role="alert" hidden></p>
+
+    <nav aria-label="Filter tasks">
+      <button data-filter="all" aria-pressed="true">All</button>
+      <button data-filter="pending" aria-pressed="false">Pending</button>
+      <button data-filter="completed" aria-pressed="false">Completed</button>
+    </nav>
+
+    <ul id="list"></ul>
+    <p id="empty" hidden></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
